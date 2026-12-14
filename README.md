@@ -1,6 +1,6 @@
 # Generative-AI-Research
 
-# Context-Guided Semantic Alignment for Hindi-to-English Meaning-Preserving Translation
+# Bridging Literal Translation Bias using Context Guided Semantic Grounding for Hindi and Marathi Figurative Language
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.0+](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
